@@ -70,32 +70,69 @@
       <a href="/" class="top-nav-brand">
         <img src="/img/dor-logo.svg" alt="דור בר שלום" class="top-nav-logo">
       </a>
+      <nav class="work-nav-links" aria-label="ניווט בעמוד">
+        <a href="#projects" class="work-nav-link">פרויקטים</a>
+        <a href="#logos" class="work-nav-link">לוגואים</a>
+        <a href="#contact" class="work-nav-link contact-btn">יצירת קשר</a>
+      </nav>
       <div class="top-nav-actions">
         <a href="mailto:dor@dorbarshalom.com?subject=%D7%91%D7%95%D7%90%D7%95%20%D7%A0%D7%91%D7%A0%D7%94%20%D7%9E%D7%A9%D7%94%D7%95%20%D7%90%D7%9E%D7%99%D7%AA%D7%99"
           class="contact-btn nav-btn" id="nav-contact-btn">בואו נדבר</a>
       </div>
     </header>
 
-    <!-- HEADER -->
+    <!-- HERO -->
     <section class="work-hero">
       <div class="work-container">
-        <h1 class="work-hero-title">היי דנה, אספתי כמה עבודות בשבילך</h1>
-        <p class="work-hero-subtitle">מבט ממוקד על מוצרי AI, מערכות מורכבות, אפליקציות בקנה מידה רחב ומיתוג.</p>
+        <div class="work-hero-grid">
+          <div class="work-hero-intro">
+            <div class="work-hero-eyebrow">
+              <span class="hero-badge-dot"></span>
+              עבודות נבחרות · Tipuli
+            </div>
+            <h1 class="work-hero-title">היי דנה, אספתי כמה עבודות בשבילך</h1>
+            <p class="work-hero-subtitle">מבט ממוקד על מוצרי AI, מערכות מורכבות, אפליקציות בקנה מידה רחב ומיתוג.</p>
+          </div>
+          <div class="work-hero-stats" aria-label="נתונים מרכזיים">
+            <div class="work-stat-row">
+              <span class="work-stat-label">הורדות לאפליקציית המובייל של D-ID</span>
+              <span class="work-stat-value">+1M</span>
+            </div>
+            <div class="work-stat-row">
+              <span class="work-stat-label">מוצרים ומערכות מקצה לקצה</span>
+              <span class="work-stat-value">7</span>
+            </div>
+            <div class="work-stat-row">
+              <span class="work-stat-label">לוגואים וזהויות מותג</span>
+              <span class="work-stat-value">12</span>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
-    <!-- TOP STRIP: D-ID Mobile App -->
-    <section class="work-top-strip-section">
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="work-projects-section">
       <div class="work-container">
-        <div class="work-top-strip">
-          <div class="work-top-strip-content">
+        <div class="work-section-header">
+          <h2 class="work-section-title">פרויקטים</h2>
+          <span class="work-section-caption">מוצרי AI, מערכות מורכבות ואפליקציות בקנה מידה רחב</span>
+        </div>
+
+        <!-- Featured Project: D-ID Mobile App -->
+        <article class="work-featured-project">
+          <a href="https://play.google.com/store/apps/details?id=com.deidentification.studio&hl=en" target="_blank"
+            rel="noopener noreferrer" class="work-featured-media" tabindex="-1" aria-hidden="true">
+            <img src="/img/work/did-mobile.jpg" alt="D-ID AI Video Generator mobile app">
+          </a>
+          <div class="work-featured-content">
             <div class="work-top-strip-badge">
               <span class="hero-badge-dot"></span>
               D-ID · אפליקציית מובייל
             </div>
-            <h2 class="work-top-strip-title">D-ID: AI Video Generator</h2>
-            <p class="work-top-strip-highlight">מ-0 למיליון+ הורדות תוך פחות משנה. בניתי את האפליקציה עם צוות מצומצם מרעיון ועד מיליון משתמשים.</p>
-            <p class="work-top-strip-desc">אפליקציית מובייל שמאפשרת לכל משתמש ליצור סרטוני אווטאר מדברים מבוססי AI ישירות מהטלפון — מתמונה וטקסט או הקלטת קול, בתוך שניות.</p>
+            <h3 class="work-featured-title">D-ID: AI Video Generator</h3>
+            <p class="work-featured-highlight">מ-0 למיליון+ הורדות תוך פחות משנה. בניתי את האפליקציה עם צוות מצומצם מרעיון ועד מיליון משתמשים.</p>
+            <p class="work-featured-desc">אפליקציית מובייל שמאפשרת לכל משתמש ליצור סרטוני אווטאר מדברים מבוססי AI ישירות מהטלפון — מתמונה וטקסט או הקלטת קול, בתוך שניות.</p>
             <div class="work-links-row">
               <a href="https://play.google.com/store/apps/details?id=com.deidentification.studio&hl=en" target="_blank"
                 rel="noopener noreferrer" class="work-card-link" aria-label="לאפליקציה ב-Google Play">
@@ -109,150 +146,135 @@
               </a>
             </div>
           </div>
-          <a href="https://play.google.com/store/apps/details?id=com.deidentification.studio&hl=en" target="_blank"
-            rel="noopener noreferrer" class="work-top-strip-media" tabindex="-1" aria-hidden="true">
-            <img src="/img/work/did-mobile.jpg" alt="D-ID AI Video Generator mobile app">
-          </a>
-        </div>
-      </div>
-    </section>
+        </article>
 
-    <!-- ZIG-ZAG SHOWCASE -->
-    <section class="zigzag-section">
-      <div class="work-container">
-        <div class="zigzag-list">
+        <!-- 2-Column Projects Grid -->
+        <div class="work-projects-grid">
 
-          <!-- 1. Storydoc: Text Left, Visual Right -->
-          <article class="zigzag-row">
-            <div class="zigzag-text">
-              <div class="zigzag-brand-row">
-                <img src="/img/logo_storydoc.svg" alt="Storydoc" class="zigzag-logo">
-                <span class="zigzag-role-pill">VP Product</span>
+          <!-- 1. Storydoc -->
+          <article class="work-project-card">
+            <a href="https://www.storydoc.com/" target="_blank" rel="noopener noreferrer" class="work-project-media"
+              tabindex="-1" aria-hidden="true">
+              <img src="/img/work/storydoc-hero.jpg" alt="Storydoc AI presentation editor" loading="lazy">
+            </a>
+            <div class="work-project-body">
+              <div class="work-project-meta">
+                <span class="work-role-pill">VP Product</span>
               </div>
-              <h3 class="zigzag-title">Storydoc</h3>
-              <p class="zigzag-highlight">בנייה מחדש של האדיטור ובנייה של ה-AI onboarding ליצירה של מצגת.</p>
-              <p class="zigzag-desc">פלטפורמה שהופכת מצגות ומסמכים עסקיים לחוויות אינטראקטיביות מבוססות דאטה, עם כלי עריכה חכמים ותובנות צפייה בזמן אמת שעוזרות לעסקים לקדם עסקאות.</p>
+              <h3 class="work-project-title">Storydoc</h3>
+              <p class="work-project-highlight">בנייה מחדש של האדיטור ובנייה של ה-AI onboarding ליצירה של מצגת.</p>
+              <p class="work-project-desc">פלטפורמה שהופכת מצגות ומסמכים עסקיים לחוויות אינטראקטיביות מבוססות דאטה, עם כלי עריכה חכמים ותובנות צפייה בזמן אמת שעוזרות לעסקים לקדם עסקאות.</p>
               <a href="https://www.storydoc.com/" target="_blank" rel="noopener noreferrer" class="work-card-link"
                 aria-label="מעבר לאתר Storydoc">
                 <span>למוצר</span>
                 <span class="material-symbols-rounded work-card-link-icon" aria-hidden="true">arrow_back</span>
               </a>
             </div>
-            <a href="https://www.storydoc.com/" target="_blank" rel="noopener noreferrer" class="zigzag-visual"
-              tabindex="-1" aria-hidden="true">
-              <img src="/img/work/storydoc-hero.jpg" alt="Storydoc AI presentation editor" loading="lazy">
-            </a>
           </article>
 
-          <!-- 2. D-ID Canva App: Visual Left, Text Right -->
-          <article class="zigzag-row zigzag-row--reverse">
-            <div class="zigzag-text">
-              <div class="zigzag-brand-row">
-                <img src="/img/work/logos/d-id-dark.svg" alt="D-ID" class="zigzag-logo">
-                <span class="zigzag-role-pill">Director of Product Integrations</span>
+          <!-- 2. D-ID Canva App -->
+          <article class="work-project-card">
+            <a href="https://www.canva.com/your-apps/AAFapKzFFus/d-id-ai-avatars" target="_blank"
+              rel="noopener noreferrer" class="work-project-media work-project-media--contain" tabindex="-1" aria-hidden="true">
+              <img src="/img/work/did-canva.jpg" alt="D-ID AI Avatars in Canva" loading="lazy">
+            </a>
+            <div class="work-project-body">
+              <div class="work-project-meta">
+                <span class="work-role-pill">Director of Product Integrations</span>
               </div>
-              <h3 class="zigzag-title">D-ID AI Avatars ב-Canva</h3>
-              <p class="zigzag-highlight">אפליקציה עם מיליוני משתמשים, בין הראשונות במרקטפלייס של קאנבה.</p>
-              <p class="zigzag-desc">תוסף וידאו מבוסס AI המאפשר ליוצרים ומעצבים להטמיע דמויות AI מדברות ישירות בתוך עיצובים ומצגות ב-Canva, כולל שותפות אסטרטגית ושילוב בתוכנית Canva Pro.</p>
+              <h3 class="work-project-title">D-ID AI Avatars ב-Canva</h3>
+              <p class="work-project-highlight">אפליקציה עם מיליוני משתמשים, בין הראשונות במרקטפלייס של קאנבה.</p>
+              <p class="work-project-desc">תוסף וידאו מבוסס AI המאפשר ליוצרים ומעצבים להטמיע דמויות AI מדברות ישירות בתוך עיצובים ומצגות ב-Canva, כולל שותפות אסטרטגית ושילוב בתוכנית Canva Pro.</p>
               <a href="https://www.canva.com/your-apps/AAFapKzFFus/d-id-ai-avatars" target="_blank"
                 rel="noopener noreferrer" class="work-card-link" aria-label="מעבר לתוסף D-ID ב-Canva">
                 <span>לתוסף ב-Canva</span>
                 <span class="material-symbols-rounded work-card-link-icon" aria-hidden="true">arrow_back</span>
               </a>
             </div>
-            <a href="https://www.canva.com/your-apps/AAFapKzFFus/d-id-ai-avatars" target="_blank"
-              rel="noopener noreferrer" class="zigzag-visual zigzag-visual--contain" tabindex="-1" aria-hidden="true">
-              <img src="/img/work/did-canva.jpg" alt="D-ID AI Avatars in Canva" loading="lazy">
-            </a>
           </article>
 
-          <!-- 3. Maintor: Text Left, Visual Right -->
-          <article class="zigzag-row">
-            <div class="zigzag-text">
-              <div class="zigzag-brand-row">
-                <img src="/img/logos/maintor.svg" alt="Maintor" class="zigzag-logo">
-                <span class="zigzag-role-pill">מייסד שותף ובונה מוצר</span>
+          <!-- 3. Maintor -->
+          <article class="work-project-card">
+            <a href="https://maintor.systems" target="_blank" rel="noopener noreferrer" class="work-project-media"
+              tabindex="-1" aria-hidden="true">
+              <img src="/img/works/screenshot-maintor.png" alt="צילום מסך מתוך Maintor" loading="lazy">
+            </a>
+            <div class="work-project-body">
+              <div class="work-project-meta">
+                <span class="work-role-pill">מייסד שותף ובונה מוצר</span>
               </div>
-              <h3 class="zigzag-title">Maintor</h3>
-              <p class="zigzag-highlight">מערכת מורכבת לניהול אחזקה במפעלים, נבנתה מאפס יחד עם שותף מעולמות התעשייה.</p>
-              <p class="zigzag-desc">מערכת CMMS לניהול תחזוקה תעשייתית: תיעוד תקלות, תזמון עבודות מונעות, ניהול חלקי חילוף ומעקב ציוד בזמן אמת עבור צוותי אחזקה ומנהלי מפעלים.</p>
+              <h3 class="work-project-title">Maintor</h3>
+              <p class="work-project-highlight">מערכת מורכבת לניהול אחזקה במפעלים, נבנתה מאפס יחד עם שותף מעולמות התעשייה.</p>
+              <p class="work-project-desc">מערכת CMMS לניהול תחזוקה תעשייתית: תיעוד תקלות, תזמון עבודות מונעות, ניהול חלקי חילוף ומעקב ציוד בזמן אמת עבור צוותי אחזקה ומנהלי מפעלים.</p>
               <a href="https://maintor.systems" target="_blank" rel="noopener noreferrer" class="work-card-link"
                 aria-label="מעבר לאתר Maintor">
                 <span>למוצר</span>
                 <span class="material-symbols-rounded work-card-link-icon" aria-hidden="true">arrow_back</span>
               </a>
             </div>
-            <a href="https://maintor.systems" target="_blank" rel="noopener noreferrer" class="zigzag-visual"
-              tabindex="-1" aria-hidden="true">
-              <img src="/img/works/screenshot-maintor.png" alt="צילום מסך מתוך Maintor" loading="lazy">
-            </a>
           </article>
 
-          <!-- 4. WiseStamp: Visual Left, Text Right -->
-          <article class="zigzag-row zigzag-row--reverse">
-            <div class="zigzag-text">
-              <div class="zigzag-brand-row">
-                <img src="/img/work/logos/wisestamp-script.png" alt="WiseStamp Logo"
-                  class="zigzag-logo zigzag-logo--wisestamp">
-                <span class="zigzag-role-pill">Head of Product</span>
+          <!-- 4. WiseStamp -->
+          <article class="work-project-card">
+            <a href="https://www.wisestamp.com/" target="_blank" rel="noopener noreferrer" class="work-project-media work-project-media--logo"
+              tabindex="-1" aria-hidden="true">
+              <img src="/img/work/logos/wisestamp-script.png" alt="WiseStamp logo" loading="lazy">
+            </a>
+            <div class="work-project-body">
+              <div class="work-project-meta">
+                <span class="work-role-pill">Head of Product</span>
               </div>
-              <h3 class="zigzag-title">WiseStamp</h3>
-              <p class="zigzag-highlight">עיצוב מלא של האדיטור ושל הלוגו.</p>
-              <p class="zigzag-desc">פלטפורמה ליצירה ולניהול מרכזי של חתימות מייל מקצועיות לעסקים ולאנשי מקצוע, עם אלמנטים מיתוגיים, קישורים וקריאות לפעולה שיווקיות בכל הודעה.</p>
+              <h3 class="work-project-title">WiseStamp</h3>
+              <p class="work-project-highlight">עיצוב מלא של האדיטור ושל הלוגו.</p>
+              <p class="work-project-desc">פלטפורמה ליצירה ולניהול מרכזי של חתימות מייל מקצועיות לעסקים ולאנשי מקצוע, עם אלמנטים מיתוגיים, קישורים וקריאות לפעולה שיווקיות בכל הודעה.</p>
               <a href="https://www.wisestamp.com/" target="_blank" rel="noopener noreferrer" class="work-card-link"
                 aria-label="מעבר לאתר WiseStamp">
                 <span>למוצר</span>
                 <span class="material-symbols-rounded work-card-link-icon" aria-hidden="true">arrow_back</span>
               </a>
             </div>
-            <a href="https://www.wisestamp.com/" target="_blank" rel="noopener noreferrer" class="zigzag-visual zigzag-visual--logo"
-              tabindex="-1" aria-hidden="true">
-              <img src="/img/work/logos/wisestamp-script.png" alt="WiseStamp logo" loading="lazy">
-            </a>
           </article>
 
-          <!-- 5. Loudly: Text Left, Visual Right -->
-          <article class="zigzag-row">
-            <div class="zigzag-text">
-              <div class="zigzag-brand-row">
-                <img src="/img/logos/loudly.svg" alt="Loudly" class="zigzag-logo">
-                <span class="zigzag-role-pill">Private Beta</span>
+          <!-- 5. Loudly -->
+          <article class="work-project-card">
+            <a href="https://getloudly.app/" target="_blank" rel="noopener noreferrer" class="work-project-media"
+              tabindex="-1" aria-hidden="true">
+              <img src="/img/works/screenshot-loudly.png" alt="צילום מסך מתוך Loudly" loading="lazy">
+            </a>
+            <div class="work-project-body">
+              <div class="work-project-meta">
+                <span class="work-role-pill">Private Beta</span>
               </div>
-              <h3 class="zigzag-title">Loudly</h3>
-              <p class="zigzag-highlight">מוצר שבניתי עם שותפה. הוא נמצא ב-Private beta. אשמח לתת לך גישה מלאה אם תרצי.</p>
-              <p class="zigzag-desc">הופכת תוכן כתוב — מאמרים, ניוזלטרים ומסמכים — לפודקאסטים איכותיים בקול AI טבעי, כדי שאפשר יהיה לצרוך תוכן בהאזנה בכל מקום ובכל זמן.</p>
+              <h3 class="work-project-title">Loudly</h3>
+              <p class="work-project-highlight">מוצר שבניתי עם שותפה. הוא נמצא ב-Private beta. אשמח לתת לך גישה מלאה אם תרצי.</p>
+              <p class="work-project-desc">הופכת תוכן כתוב — מאמרים, ניוזלטרים ומסמכים — לפודקאסטים איכותיים בקול AI טבעי, כדי שאפשר יהיה לצרוך תוכן בהאזנה בכל מקום ובכל זמן.</p>
               <a href="https://getloudly.app/" target="_blank" rel="noopener noreferrer" class="work-card-link"
                 aria-label="מעבר לאתר Loudly">
                 <span>למוצר</span>
                 <span class="material-symbols-rounded work-card-link-icon" aria-hidden="true">arrow_back</span>
               </a>
             </div>
-            <a href="https://getloudly.app/" target="_blank" rel="noopener noreferrer" class="zigzag-visual"
-              tabindex="-1" aria-hidden="true">
-              <img src="/img/works/screenshot-loudly.png" alt="צילום מסך מתוך Loudly" loading="lazy">
-            </a>
           </article>
 
-          <!-- 6. Bentz: Visual Left, Text Right -->
-          <article class="zigzag-row zigzag-row--reverse">
-            <div class="zigzag-text">
-              <div class="zigzag-brand-row">
-                <img src="/img/logos/bentz.svg" alt="Bentz" class="zigzag-logo">
-                <span class="zigzag-role-pill">בבנייה עם שותף</span>
+          <!-- 6. Bentz -->
+          <article class="work-project-card">
+            <a href="https://bentz.bot/" target="_blank" rel="noopener noreferrer" class="work-project-media"
+              tabindex="-1" aria-hidden="true">
+              <img src="/img/work/bentz-hero.jpg" alt="צילום מסך מתוך Bentz" loading="lazy">
+            </a>
+            <div class="work-project-body">
+              <div class="work-project-meta">
+                <span class="work-role-pill">בבנייה עם שותף</span>
               </div>
-              <h3 class="zigzag-title">Bentz</h3>
-              <p class="zigzag-highlight">מוצר שאני בונה עם שותף.</p>
-              <p class="zigzag-desc">שירות שמנטר קבוצות וואטסאפ כיתתיות ומזהה תוכן פוגעני — בריונות, אלימות ותכנים לא הולמים. הורים וועדי כיתה מקבלים דוחות שבועיים והתראות בזמן אמת, תוך שמירה על פרטיות המשתתפים.</p>
+              <h3 class="work-project-title">Bentz</h3>
+              <p class="work-project-highlight">מוצר שאני בונה עם שותף.</p>
+              <p class="work-project-desc">שירות שמנטר קבוצות וואטסאפ כיתתיות ומזהה תוכן פוגעני — בריונות, אלימות ותכנים לא הולמים. הורים וועדי כיתה מקבלים דוחות שבועיים והתראות בזמן אמת, תוך שמירה על פרטיות המשתתפים.</p>
               <a href="https://bentz.bot/" target="_blank" rel="noopener noreferrer" class="work-card-link"
                 aria-label="מעבר לאתר Bentz">
                 <span>למוצר</span>
                 <span class="material-symbols-rounded work-card-link-icon" aria-hidden="true">arrow_back</span>
               </a>
             </div>
-            <a href="https://bentz.bot/" target="_blank" rel="noopener noreferrer" class="zigzag-visual"
-              tabindex="-1" aria-hidden="true">
-              <img src="/img/work/bentz-hero.jpg" alt="צילום מסך מתוך Bentz" loading="lazy">
-            </a>
           </article>
 
         </div>
@@ -260,15 +282,17 @@
     </section>
 
     <!-- LOGOS SECTION -->
-    <section class="work-logos-section">
+    <section id="logos" class="work-logos-section">
       <div class="work-container">
         <div class="work-logos-header">
+          <div>
+            <h2 class="work-logos-title">לוגואים שעיצבתי</h2>
+            <p class="work-logos-subtitle">מבחר לוגואים וזהויות מותג שעיצבתי לחברות, סטארטאפים ועסקים.</p>
+          </div>
           <div class="section-badge">
             <span class="hero-badge-dot"></span>
-            מיתוג וזהות ויזואלית
+            מיתוג וזהות ויזואלית · 12 לוגואים
           </div>
-          <h2 class="work-logos-title">לוגואים שעיצבתי</h2>
-          <p class="work-logos-subtitle">מבחר לוגואים וזהויות מותג שעיצבתי לחברות, סטארטאפים ועסקים.</p>
         </div>
 
         <div class="work-logos-grid">
@@ -389,7 +413,7 @@
       updateNavScroll();
 
       // Track works product links
-      document.querySelectorAll('.work-card-link, .zigzag-visual, .work-top-strip-media').forEach(function (link) {
+      document.querySelectorAll('.work-card-link, .work-featured-media, .work-project-media').forEach(function (link) {
         link.addEventListener('click', function () {
           if (window.mixpanel) {
             mixpanel.track('works', { action: 'click' });
