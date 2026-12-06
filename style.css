@@ -1823,8 +1823,6 @@ a:hover {
    ========================================================================== */
 .work-hero {
   padding: 48px 6vw 32px;
-  max-width: 1200px;
-  margin: 0 auto;
 }
 
 .work-hero-title {
@@ -1907,12 +1905,22 @@ a:hover {
 }
 
 .work-top-strip-media {
-  border-radius: 14px;
+  border-radius: 8px;
   overflow: hidden;
-  border: 1px solid #E7E9EC;
-  background: #FFFFFF;
+  border: none;
+  background: transparent;
   aspect-ratio: 16 / 10;
   display: block;
+}
+
+.work-top-strip-media--contain {
+  aspect-ratio: auto;
+  height: 420px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  padding: 0;
 }
 
 .work-top-strip-media img {
@@ -1920,12 +1928,16 @@ a:hover {
   height: 100%;
   object-fit: cover;
   object-position: top center;
+  border-radius: 8px;
   display: block;
-  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-.work-top-strip-media:hover img {
-  transform: scale(1.03);
+.work-top-strip-media--contain img {
+  width: auto;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  object-position: center;
 }
 
 /* Zig-Zag Showcase */
@@ -1959,19 +1971,12 @@ a:hover {
 .zigzag-visual {
   direction: rtl;
   display: block;
-  border-radius: 16px;
+  border-radius: 8px;
   overflow: hidden;
-  border: 1px solid #E7E9EC;
-  background: #F4F6F8;
+  border: none;
+  background: transparent;
   aspect-ratio: 16 / 10;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.04);
-  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
-}
-
-.zigzag-visual:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.07);
-  border-color: #D0D5DD;
+  box-shadow: none;
 }
 
 .zigzag-visual img {
@@ -1979,12 +1984,43 @@ a:hover {
   height: 100%;
   object-fit: cover;
   object-position: top center;
+  border-radius: 8px;
   display: block;
-  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-.zigzag-visual:hover img {
-  transform: scale(1.03);
+.zigzag-visual--contain {
+  background: transparent;
+  aspect-ratio: auto;
+  height: 440px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.zigzag-visual--contain img {
+  width: auto;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+
+.zigzag-visual--logo {
+  background: transparent;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.zigzag-visual--logo img {
+  width: auto;
+  height: auto;
+  max-width: 72%;
+  max-height: 72%;
+  object-fit: contain;
+  object-position: center;
 }
 
 .zigzag-row--reverse .zigzag-visual {
@@ -1997,22 +2033,22 @@ a:hover {
 
 .zigzag-brand-row {
   display: flex;
-  align-items: center;
-  gap: 14px;
-  flex-wrap: wrap;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
 }
 
 .zigzag-logo {
-  height: 28px;
+  height: 40px;
   width: auto;
-  max-width: 160px;
+  max-width: 220px;
   object-fit: contain;
   display: block;
 }
 
 .zigzag-logo--wisestamp {
-  height: 44px;
-  max-width: 180px;
+  height: 54px;
+  max-width: 220px;
 }
 
 .zigzag-role-pill {
@@ -2081,7 +2117,8 @@ a:hover {
   border: 1px solid #E7E9EC;
   border-radius: 16px;
   aspect-ratio: 4 / 3;
-  padding: 28px;
+  padding: 16px;
+  overflow: hidden;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -2095,12 +2132,33 @@ a:hover {
 }
 
 .work-logo-card img {
-  max-width: 82%;
-  max-height: 78%;
+  max-width: 92%;
+  max-height: 88%;
   width: auto;
   height: auto;
   object-fit: contain;
   display: block;
+}
+
+.work-logo-card--boost img {
+  max-width: 98%;
+  max-height: 94%;
+  transform: scale(1.25);
+}
+
+.work-logo-card--svg img {
+  width: 72%;
+  max-height: 55%;
+}
+
+.work-logo-card--compact img {
+  max-width: 66%;
+  max-height: 58%;
+}
+
+.work-logo-card--svg.work-logo-card--compact img {
+  width: 54%;
+  max-height: 42%;
 }
 
 @media (max-width: 900px) {
